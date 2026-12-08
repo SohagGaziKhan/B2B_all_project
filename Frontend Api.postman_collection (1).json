@@ -1,0 +1,779 @@
+{
+  "info": {
+    "_postman_id": "ac9594ad-f7b1-49e9-a57f-467dda9c83dd",
+    "name": "Frontend Api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "36764607",
+    "_collection_link": "https://go.postman.co/collection/36764607-ac9594ad-f7b1-49e9-a57f-467dda9c83dd?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Pages",
+      "item": [
+        {
+          "name": "section-pages",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/v1/page/testimonials",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "page",
+                "testimonials"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "settings",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/v1/settings",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "settings"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Quotation-request",
+      "item": [
+        {
+          "name": "quotation-request",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "full_name",
+                  "value": "dsfsdfsd",
+                  "type": "text"
+                },
+                {
+                  "key": "phone_number",
+                  "value": "dfsdf",
+                  "type": "text"
+                },
+                {
+                  "key": "email_address",
+                  "value": "fsdfsdf@sdfsdf",
+                  "type": "text"
+                },
+                {
+                  "key": "product_name",
+                  "value": "fdsfsdf",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://admin.softzs.org/api/v1/requests/quotation",
+              "protocol": "https",
+              "host": [
+                "admin",
+                "softzs",
+                "org"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "requests",
+                "quotation"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "contact-request",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "sdfsdfsdf",
+                  "type": "text"
+                },
+                {
+                  "key": "email_address",
+                  "value": "dsfsdfsdf@sdftsdfsdf",
+                  "type": "text"
+                },
+                {
+                  "key": "message",
+                  "value": "fsdfsdf",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://admin.softzs.org/api/v1/requests/contact-us",
+              "protocol": "https",
+              "host": [
+                "admin",
+                "softzs",
+                "org"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "requests",
+                "contact-us"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "frontend",
+      "item": [
+        {
+          "name": "countries",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/v1/countries",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "countries"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "countries-with-type",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/v1/countries?type=export",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "countries"
+              ],
+              "query": [
+                {
+                  "key": "type",
+                  "value": "export"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Products",
+      "item": [
+        {
+          "name": "getAllproduct",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "http://admin.softzs.org/api/v1/products",
+              "protocol": "http",
+              "host": [
+                "admin",
+                "softzs",
+                "org"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "products"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getAllproduct  type export",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/v1/products?type=export",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "products"
+              ],
+              "query": [
+                {
+                  "key": "type",
+                  "value": "export"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get Allproduct  type import",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/v1/products?type=import",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "products"
+              ],
+              "query": [
+                {
+                  "key": "type",
+                  "value": "import"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "user-login-email",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "email",
+                  "value": "testapi@gmail.com",
+                  "type": "text",
+                  "uuid": "c253cc9f-ba87-4703-97d4-d56055fe5c45"
+                },
+                {
+                  "key": "password",
+                  "value": "testapi@gmail.com",
+                  "type": "text",
+                  "uuid": "1e23b399-f4bf-48b8-848c-8b1e02c8bdae"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://admin.softzs.org/api/v1/login/email",
+              "protocol": "https",
+              "host": [
+                "admin",
+                "softzs",
+                "org"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "login",
+                "email"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "user-login-number",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "number",
+                  "value": "01521700903",
+                  "type": "text"
+                },
+                {
+                  "key": "password",
+                  "value": "Softzs123",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/v1/login/phone",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "login",
+                "phone"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "user-registration",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "rrrrrrrrrrrrr",
+                  "type": "text"
+                },
+                {
+                  "key": "address",
+                  "value": "dfgdfgdfgdfgdfg",
+                  "type": "text"
+                },
+                {
+                  "key": "number",
+                  "value": "01214547874",
+                  "type": "text"
+                },
+                {
+                  "key": "email",
+                  "value": "testapi@gmail.com",
+                  "type": "text"
+                },
+                {
+                  "key": "password",
+                  "value": "testapi@gmail.com",
+                  "type": "text"
+                },
+                {
+                  "key": "confirmationPassword",
+                  "value": "testapi@gmail.com",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/v1/user/register",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "user",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Auth-user",
+      "item": [
+        {
+          "name": "my-contact-request",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer 1|XF0RBUnSuw92uFjaIJm5wCAPRFGkWa8o6HCTLKgNb78422bc",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "rrrrrrrrrrrrr",
+                  "type": "text"
+                },
+                {
+                  "key": "address",
+                  "value": "dfgdfgdfgdfgdfg",
+                  "type": "text"
+                },
+                {
+                  "key": "number",
+                  "value": "44444464406",
+                  "type": "text"
+                },
+                {
+                  "key": "email",
+                  "value": "fdgdfg86dfgfdg@gmail.com096",
+                  "type": "text"
+                },
+                {
+                  "key": "password",
+                  "value": "fdgfdgdfg",
+                  "type": "text"
+                },
+                {
+                  "key": "confirmationPassword",
+                  "value": "fdgfdgdfg",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/v1/my/contact-requests",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "my",
+                "contact-requests"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "my-quotation-request",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer 1|XF0RBUnSuw92uFjaIJm5wCAPRFGkWa8o6HCTLKgNb78422bc",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "rrrrrrrrrrrrr",
+                  "type": "text"
+                },
+                {
+                  "key": "address",
+                  "value": "dfgdfgdfgdfgdfg",
+                  "type": "text"
+                },
+                {
+                  "key": "number",
+                  "value": "44444464406",
+                  "type": "text"
+                },
+                {
+                  "key": "email",
+                  "value": "fdgdfg86dfgfdg@gmail.com096",
+                  "type": "text"
+                },
+                {
+                  "key": "password",
+                  "value": "fdgfdgdfg",
+                  "type": "text"
+                },
+                {
+                  "key": "confirmationPassword",
+                  "value": "fdgfdgdfg",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/v1/my/quotation-requests",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "my",
+                "quotation-requests"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "auth-check",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer 3|GLQfWbjubIdGpnbH3t720Xjmd3ytzDbK5PzAoIGn4e5985f5",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "https://admin.softzs.org/api/v1/check-auth",
+              "protocol": "https",
+              "host": [
+                "admin",
+                "softzs",
+                "org"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "check-auth"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "auth-user-data",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer 3|GLQfWbjubIdGpnbH3t720Xjmd3ytzDbK5PzAoIGn4e5985f5",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "https://admin.softzs.org/api/v1/auth-user",
+              "protocol": "https",
+              "host": [
+                "admin",
+                "softzs",
+                "org"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "auth-user"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "auth-user-data local",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer 1|MgoExnoVfJtG1kLiKIAMHqwG5dfKy5YW7eqpKsB205ee51be",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/v1/auth-user?types=report,contact,sdfsdfsdf",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "auth-user"
+              ],
+              "query": [
+                {
+                  "key": "types",
+                  "value": "report,contact,sdfsdfsdf"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
